@@ -1,0 +1,133 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf0f7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #dce4ee;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(31, 45, 61, 0.08);
+    transition: all 0.3s ease;
+}
+
+/* Card hover */
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(31, 45, 61, 0.15);
+    border-color: #b8c9df;
+}
+
+h1 {
+    font-size: 25px;
+    color: #263449;
+    margin-bottom: 22px;
+}
+
+#noteInput {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5deea;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    margin-bottom: 12px;
+    transition: 0.2s;
+}
+
+#noteInput:focus {
+    border-color: #4776b8;
+    box-shadow: 0 0 0 3px rgba(71, 118, 184, 0.12);
+}
+
+button {
+    padding: 11px 14px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s ease;
+}
+
+#addNoteBtn {
+    width: 100%;
+    background: #355f96;
+    color: white;
+    margin-bottom: 10px;
+}
+
+#addNoteBtn:hover {
+    background: #274b7c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(53, 95, 150, 0.2);
+}
+
+#clearNotesBtn {
+    width: 100%;
+    background: #edf1f6;
+    color: #34445b;
+    margin-bottom: 20px;
+}
+
+#clearNotesBtn:hover {
+    background: #dfe6ef;
+}
+
+#notesList {
+    list-style: none;
+}
+
+#notesList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    margin-bottom: 10px;
+    background: #f8fafc;
+    border: 1px solid #e4eaf1;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #34445b;
+    word-break: break-word;
+    transition: all 0.2s ease;
+}
+
+#notesList li:hover {
+    background: #f0f5fb;
+    border-color: #c4d4e8;
+    box-shadow: 0 4px 12px rgba(31, 45, 61, 0.08);
+    transform: translateX(3px);
+}
+
+#notesList li button {
+    background: #feecec;
+    color: #c03939;
+    flex-shrink: 0;
+}
+
+#notesList li button:hover {
+    background: #fbd5d5;
+    transform: scale(1.04);
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+}
